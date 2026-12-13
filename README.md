@@ -66,4 +66,4 @@ The dashboard also makes the remaining missing-data issue visible: some payment-
 
 ## Dashboard
 
-![Café Sales Executive Dashboard](cafe-sales-dashboard.png)
+![Café Sales Executive Dashboard](Cafe-Sales-Dashboard.PNG)
